@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\LP3\\Parcial LP3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{54D616C2-778F-42A4-A830-D0CD0064797B}|Parcial LP3.csproj|D:\\LP3\\Parcial LP3\\inicio.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{54D616C2-778F-42A4-A830-D0CD0064797B}|Parcial LP3.csproj|solutionrelative:inicio.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D616C2-778F-42A4-A830-D0CD0064797B}|Parcial LP3.csproj|D:\\LP3\\Parcial LP3\\baja.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{54D616C2-778F-42A4-A830-D0CD0064797B}|Parcial LP3.csproj|solutionrelative:baja.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D616C2-778F-42A4-A830-D0CD0064797B}|Parcial LP3.csproj|D:\\LP3\\Parcial LP3\\modificacion.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{54D616C2-778F-42A4-A830-D0CD0064797B}|Parcial LP3.csproj|solutionrelative:modificacion.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D616C2-778F-42A4-A830-D0CD0064797B}|Parcial LP3.csproj|D:\\LP3\\Parcial LP3\\consulta.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{54D616C2-778F-42A4-A830-D0CD0064797B}|Parcial LP3.csproj|solutionrelative:consulta.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D616C2-778F-42A4-A830-D0CD0064797B}|Parcial LP3.csproj|D:\\LP3\\Parcial LP3\\alta.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{54D616C2-778F-42A4-A830-D0CD0064797B}|Parcial LP3.csproj|solutionrelative:alta.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D616C2-778F-42A4-A830-D0CD0064797B}|Parcial LP3.csproj|d:\\lp3\\parcial lp3\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{54D616C2-778F-42A4-A830-D0CD0064797B}|Parcial LP3.csproj|solutionrelative:style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "style.css",
+              "DocumentMoniker": "D:\\LP3\\Parcial LP3\\style.css",
+              "RelativeDocumentMoniker": "style.css",
+              "ToolTip": "D:\\LP3\\Parcial LP3\\style.css",
+              "RelativeToolTip": "style.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-08T23:28:24.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Alta.aspx",
+              "DocumentMoniker": "D:\\LP3\\Parcial LP3\\Alta.aspx",
+              "RelativeDocumentMoniker": "Alta.aspx",
+              "ToolTip": "D:\\LP3\\Parcial LP3\\Alta.aspx",
+              "RelativeToolTip": "Alta.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-04T22:40:41.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Consulta.aspx",
+              "DocumentMoniker": "D:\\LP3\\Parcial LP3\\Consulta.aspx",
+              "RelativeDocumentMoniker": "Consulta.aspx",
+              "ToolTip": "D:\\LP3\\Parcial LP3\\Consulta.aspx",
+              "RelativeToolTip": "Consulta.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-04T22:41:20.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Modificacion.aspx",
+              "DocumentMoniker": "D:\\LP3\\Parcial LP3\\Modificacion.aspx",
+              "RelativeDocumentMoniker": "Modificacion.aspx",
+              "ToolTip": "D:\\LP3\\Parcial LP3\\Modificacion.aspx",
+              "RelativeToolTip": "Modificacion.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-04T22:41:06.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Baja.aspx",
+              "DocumentMoniker": "D:\\LP3\\Parcial LP3\\Baja.aspx",
+              "RelativeDocumentMoniker": "Baja.aspx",
+              "ToolTip": "D:\\LP3\\Parcial LP3\\Baja.aspx",
+              "RelativeToolTip": "Baja.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-04T22:40:50.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Inicio.aspx",
+              "DocumentMoniker": "D:\\LP3\\Parcial LP3\\Inicio.aspx",
+              "RelativeDocumentMoniker": "Inicio.aspx",
+              "ToolTip": "D:\\LP3\\Parcial LP3\\Inicio.aspx",
+              "RelativeToolTip": "Inicio.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-04T22:37:18.035Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

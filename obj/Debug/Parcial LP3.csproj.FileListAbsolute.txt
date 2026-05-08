@@ -1,0 +1,74 @@
+D:\LP3\Parcial LP3\bin\Parcial LP3.dll.config
+D:\LP3\Parcial LP3\bin\Parcial LP3.dll
+D:\LP3\Parcial LP3\bin\Parcial LP3.pdb
+D:\LP3\Parcial LP3\bin\roslyn\csc.exe
+D:\LP3\Parcial LP3\bin\roslyn\csc.exe.config
+D:\LP3\Parcial LP3\bin\roslyn\csc.rsp
+D:\LP3\Parcial LP3\bin\roslyn\csi.exe
+D:\LP3\Parcial LP3\bin\roslyn\csi.exe.config
+D:\LP3\Parcial LP3\bin\roslyn\csi.rsp
+D:\LP3\Parcial LP3\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\LP3\Parcial LP3\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\LP3\Parcial LP3\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\LP3\Parcial LP3\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\LP3\Parcial LP3\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\LP3\Parcial LP3\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\LP3\Parcial LP3\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\LP3\Parcial LP3\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\LP3\Parcial LP3\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\LP3\Parcial LP3\bin\roslyn\Microsoft.Managed.Core.targets
+D:\LP3\Parcial LP3\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\LP3\Parcial LP3\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.AppContext.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.Collections.Immutable.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.Console.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.Globalization.Calendars.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.IO.Compression.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.IO.FileSystem.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.Net.Http.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.Net.Sockets.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.Reflection.Metadata.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.ValueTuple.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.Xml.XmlDocument.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.Xml.XPath.dll
+D:\LP3\Parcial LP3\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\LP3\Parcial LP3\bin\roslyn\vbc.exe
+D:\LP3\Parcial LP3\bin\roslyn\vbc.exe.config
+D:\LP3\Parcial LP3\bin\roslyn\vbc.rsp
+D:\LP3\Parcial LP3\bin\roslyn\VBCSCompiler.exe
+D:\LP3\Parcial LP3\bin\roslyn\VBCSCompiler.exe.config
+D:\LP3\Parcial LP3\bin\Antlr3.Runtime.dll
+D:\LP3\Parcial LP3\bin\Microsoft.AspNet.FriendlyUrls.dll
+D:\LP3\Parcial LP3\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+D:\LP3\Parcial LP3\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\LP3\Parcial LP3\bin\Microsoft.ScriptManager.MSAjax.dll
+D:\LP3\Parcial LP3\bin\Microsoft.ScriptManager.WebForms.dll
+D:\LP3\Parcial LP3\bin\Microsoft.Web.Infrastructure.dll
+D:\LP3\Parcial LP3\bin\Newtonsoft.Json.dll
+D:\LP3\Parcial LP3\bin\System.Web.Optimization.dll
+D:\LP3\Parcial LP3\bin\WebGrease.dll
+D:\LP3\Parcial LP3\bin\System.Web.Optimization.xml
+D:\LP3\Parcial LP3\bin\Newtonsoft.Json.xml
+D:\LP3\Parcial LP3\bin\Antlr3.Runtime.pdb
+D:\LP3\Parcial LP3\bin\Microsoft.AspNet.FriendlyUrls.xml
+D:\LP3\Parcial LP3\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\LP3\Parcial LP3\bin\es\System.Web.Optimization.resources.dll
+D:\LP3\Parcial LP3\bin\es\Microsoft.AspNet.FriendlyUrls.resources.dll
+D:\LP3\Parcial LP3\obj\Debug\Parcial LP3.csproj.AssemblyReference.cache
+D:\LP3\Parcial LP3\obj\Debug\Parcial LP3.csproj.CoreCompileInputs.cache
+D:\LP3\Parcial LP3\obj\Debug\Parcial .3341501B.Up2Date
+D:\LP3\Parcial LP3\obj\Debug\Parcial LP3.dll
+D:\LP3\Parcial LP3\obj\Debug\Parcial LP3.pdb
